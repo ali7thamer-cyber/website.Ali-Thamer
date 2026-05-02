@@ -1,0 +1,86 @@
+/* تنسيقات عامة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* قسم الواجهة (Hero) */
+.hero-section {
+    background: linear-gradient(135deg, #3388dc, #34495e);
+    color: white;
+    padding: 60px 0;
+    border-bottom: 5px solid #3498db;
+}
+
+.profile-img-container {
+    margin-bottom: 20px;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.bio {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+/* المهارات */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.skill-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-weight: bold;
+    color: #2980b9;
+}
+
+/* كتب الشكر */
+.appreciation-list {
+    list-style: none;
+    padding: 0;
+    text-align: right;
+}
+
+.appreciation-list li {
+    background: #e8f4fd;
+    margin: 10px 0;
+    padding: 15px;
+    border-right: 5px solid #3498db;
+    border-radius: 4px;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-top: 40px;
+}
+
+footer {
+    padding: 20px;
+    background: #2c3e50;
+    color: white;
+    margin-top: 50px;
+}
